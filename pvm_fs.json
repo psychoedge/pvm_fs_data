@@ -1,0 +1,1299 @@
+{
+  "structure": {
+    "medals": [
+      {
+        "name": "Player",
+        "icon": "\uF111",
+        "colour": "BBB"
+      },
+      {
+        "name": "Intermediate",
+        "icon": "\uF111",
+        "colour": "EC3"
+      },
+      {
+        "name": "Advanced",
+        "icon": "\uF111",
+        "colour": "c63"
+      },
+      {
+        "name": "Alien",
+        "icon": "\uF111",
+        "colour": "488"
+      }
+    ],
+    "id": 2
+  },
+  "maps": [
+    {
+      "uid": "ALlyAPjW4BpO6cN3AP3pv2f2Rpk",
+      "tmx_id": 57991,
+      "name": "Joy Ride",
+      "author": "AR_MoniTor",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "F",
+        "times": [
+          43500,
+          43300,
+          43150,
+          43050
+        ]
+      }
+    },
+    {
+      "uid": "CJt8poPdswmHFghwtjoVmc920E2",
+      "tmx_id": 30948,
+      "name": "Abzan",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "F",
+        "times": [
+          45250,
+          44750,
+          44350,
+          44000
+        ]
+      }
+    },
+    {
+      "uid": "u10gIrMVVG_NexcE95Ep7t5xkKd",
+      "tmx_id": 15081,
+      "name": "Crayons",
+      "author": "EntryLag",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "F",
+        "times": [
+          35100,
+          34700,
+          34450,
+          34300
+        ]
+      }
+    },
+    {
+      "uid": "GzCDgfzAjJ5Y_8zsihv9zsU6Pa8",
+      "tmx_id": 15796,
+      "name": "Easy FS #2",
+      "author": "JUT.DAN",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "F",
+        "times": [
+          38250,
+          38050,
+          37900,
+          37800
+        ]
+      }
+    },
+    {
+      "uid": "BtpgTa5ENV_bpnWIQRv2Nr6Q5Ql",
+      "tmx_id": 2536,
+      "name": "black coffee, no milk",
+      "author": "xSpeeddemon",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "F",
+        "times": [
+          48950,
+          48700,
+          48500,
+          48400
+        ]
+      }
+    },
+    {
+      "uid": "lWddkP8cxrmUL3RTp633mpu8Dm7",
+      "tmx_id": 33208,
+      "name": "Urban Dash",
+      "author": "Danger.Rae",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          46700,
+          46300,
+          45950,
+          45650
+        ]
+      }
+    },
+    {
+      "uid": "MGGEPxbfKMbvINUElzg8jcEkCqe",
+      "tmx_id": 87546,
+      "name": "Left or Right",
+      "author": "Han-Tyumi_TM",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          48750,
+          48300,
+          47950,
+          47650
+        ]
+      }
+    },
+    {
+      "uid": "kgnTnaGePh55DktNc959PMDHwp3",
+      "tmx_id": 38423,
+      "name": "White Wolf",
+      "author": "Unrider",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          45500,
+          45150,
+          44850,
+          44600
+        ]
+      }
+    },
+    {
+      "uid": "wq7RcmdkKRNh6KlMiUJ3SmB2Vpe",
+      "tmx_id": 52866,
+      "name": "Mardu",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          45400,
+          44950,
+          44600,
+          44300
+        ]
+      }
+    },
+    {
+      "uid": "8IMz8cA9WH_zj0XsIubsa03hu5",
+      "tmx_id": 30348,
+      "name": "purple",
+      "author": "EntryLag",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          38950,
+          38600,
+          38250,
+          37950
+        ]
+      }
+    },
+    {
+      "uid": "79VVJKq2MKPUygVNbse0ZjaBlOg",
+      "tmx_id": 65357,
+      "name": "Dasha22",
+      "author": "MariogalaxieTM",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "REMAKE",
+        "times": [
+          41000,
+          40650,
+          40300,
+          40050
+        ]
+      }
+    },
+    {
+      "uid": "7FRBrQ1cfqT4x7Bbad77YembFEi",
+      "tmx_id": 1950,
+      "name": "XXX Firebrand 2020",
+      "author": "reilem",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "REMAKE",
+        "times": [
+          47350,
+          47050,
+          46850,
+          46700
+        ]
+      }
+    },
+    {
+      "uid": "VGzNpyt1YiDt3BrdK4_MXQWBoP",
+      "tmx_id": 35053,
+      "name": "For da YoloScrupz",
+      "author": "Evo.Chroma",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "REMAKE",
+        "times": [
+          44850,
+          44450,
+          44100,
+          43850
+        ]
+      }
+    },
+    {
+      "uid": "GRKDr1frPJKJP0ttD6cWScBMJvi",
+      "tmx_id": 17118,
+      "name": "﻿イ入»ŦlєॅxN - Kings Never Die 2020",
+      "author": "bartsimpson94",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "REMAKE",
+        "times": [
+          44150,
+          43750,
+          43450,
+          43250
+        ]
+      }
+    },
+    {
+      "uid": "upN8DXPGXKVLzkzLU4VCCcUHgIj",
+      "tmx_id": 25,
+      "name": "Kindheitstrauma 2020",
+      "author": "ItsPhenom",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "REMAKE",
+        "times": [
+          45900,
+          45600,
+          45300,
+          45100
+        ]
+      }
+    },
+    {
+      "uid": "20wSShPT59bArmbw2DfKgjEYlH7",
+      "tmx_id": 31312,
+      "name": "Gimmick CE",
+      "author": "EntryLag",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "E",
+        "times": [
+          38950,
+          38625,
+          38300,
+          38050
+        ]
+      }
+    },
+    {
+      "uid": "A_KS_19tfM8dkSSXF5p9CB2HWx4",
+      "tmx_id": 63752,
+      "name": "Mile Zero",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "E",
+        "times": [
+          43050,
+          42650,
+          42250,
+          41950
+        ]
+      }
+    },
+    {
+      "uid": "7x9wIwKR9CO5fUgQ7GNShFzAoPh",
+      "tmx_id": 76338,
+      "name": "Nassau NSC",
+      "author": "Whiskey..",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "E",
+        "times": [
+          41000,
+          40600,
+          40250,
+          39950
+        ]
+      }
+    },
+    {
+      "uid": "15wd42otetGev3Bq6prSvX0piwd",
+      "tmx_id": 32715,
+      "name": "Early Bird",
+      "author": "CleanColeDrive",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "E",
+        "times": [
+          40850,
+          40550,
+          40300,
+          40050
+        ]
+      }
+    },
+    {
+      "uid": "hXTDX6wgC5soZCIBBm9J5H_gpfj",
+      "tmx_id": 43452,
+      "name": "RUMBLE",
+      "author": "eddie0809",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "E",
+        "times": [
+          31750,
+          31500,
+          31250,
+          31100
+        ]
+      }
+    },
+    {
+      "uid": "xdn1z4g3rcPg_k8EMRXuNqwWR5",
+      "tmx_id": 4555,
+      "name": "Neckarwiese",
+      "author": "AR_FireFox.",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "OLDIES",
+        "times": [
+          33800,
+          33550,
+          33300,
+          33100
+        ]
+      }
+    },
+    {
+      "uid": "6C4MJAFg4KO7jn2i4RLVK7DHHvh",
+      "tmx_id": 4128,
+      "name": "Dionysos",
+      "author": "RadixLecti",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "OLDIES",
+        "times": [
+          39400,
+          39050,
+          38800,
+          38600
+        ]
+      }
+    },
+    {
+      "uid": "MGf_mxHUx1OlSpDGdmruR8LX8d",
+      "tmx_id": 867,
+      "name": "Lychee tree",
+      "author": "apX.Litchy",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "OLDIES",
+        "times": [
+          41450,
+          41150,
+          40950,
+          40750
+        ]
+      }
+    },
+    {
+      "uid": "lEQtnZ7wHpyA30FwJCrMb2g2d2n",
+      "tmx_id": 4746,
+      "name": "Hourglass",
+      "author": "MariogalaxieTM",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "OLDIES",
+        "times": [
+          52450,
+          52000,
+          51700,
+          51450
+        ]
+      }
+    },
+    {
+      "uid": "y45oxsgxdywe_jXhl9r5YJ25wm",
+      "tmx_id": 3980,
+      "name": "concrete charm'",
+      "author": "apX.Phoenix",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "OLDIES",
+        "times": [
+          42850,
+          42400,
+          42100,
+          41850
+        ]
+      }
+    },
+    {
+      "uid": "oU7sRtkmX2fRqRFH5kRCM0A7IHm",
+      "tmx_id": 198320,
+      "name": "Romance Is Dead (no cut)",
+      "author": "rezzn.cute",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "D",
+        "times": [
+          44850,
+          44450,
+          44100,
+          43800
+        ]
+      }
+    },
+    {
+      "uid": "NlEZyueVtqqF4Zr2w2h1kB17HEh",
+      "tmx_id": 20850,
+      "name": "reWild",
+      "author": "Roxiie",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "D",
+        "times": [
+          46550,
+          46200,
+          45950,
+          45750
+        ]
+      }
+    },
+    {
+      "uid": "M1JvgWHxjq3NHN8Dl9Sn3RNwHK6",
+      "tmx_id": 81546,
+      "name": "entubed",
+      "author": "offan-",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "D",
+        "times": [
+          43050,
+          42750,
+          42500,
+          42350
+        ]
+      }
+    },
+    {
+      "uid": "Yj3xLub0QotFXPo4kVO3ip7G9Re",
+      "tmx_id": 99749,
+      "name": "FSF || Resolve",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "D",
+        "times": [
+          47050,
+          46600,
+          46250,
+          45900
+        ]
+      }
+    },
+    {
+      "uid": "W1DVbU61h7RmnsGSR7rmU1CP5K5",
+      "tmx_id": 56974,
+      "name": "Shred Valley Speedway",
+      "author": "Danger.Rae",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "D",
+        "times": [
+          43050,
+          42700,
+          42350,
+          42150
+        ]
+      }
+    },
+    {
+      "uid": "aMkuNnWh9pt5_QZKYgkxktYSYbf",
+      "tmx_id": 91485,
+      "name": "FSF || Goblin",
+      "author": "willeknas",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "C",
+        "times": [
+          42000,
+          41600,
+          41250,
+          41000
+        ]
+      }
+    },
+    {
+      "uid": "mbxoQTKDtmwZPvXcNn5ygyy5uF5",
+      "tmx_id": 84615,
+      "name": "FSOTW | Necropolis",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "C",
+        "times": [
+          44050,
+          43600,
+          43250,
+          42950
+        ]
+      }
+    },
+    {
+      "uid": "WQzn4CFJEQe_pwzZOdxpaL2vQJ2",
+      "tmx_id": 89302,
+      "name": "[Bakery] - Velvet",
+      "author": "That_Ski_Freak",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "C",
+        "times": [
+          37950,
+          37650,
+          37400,
+          37200
+        ]
+      }
+    },
+    {
+      "uid": "Ge3CfRIscCt8ZDwRbR_xw2_OXc8",
+      "tmx_id": 59683,
+      "name": "Valhalla",
+      "author": "rW.Jonastrovje",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "C",
+        "times": [
+          42050,
+          41500,
+          41000,
+          40600
+        ]
+      }
+    },
+    {
+      "uid": "T2X90op1gC4pjKdxXInIBKVMdX7",
+      "tmx_id": 167982,
+      "name": "Paranoia-ft Panth Uncut",
+      "author": "ASB_42",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "C",
+        "times": [
+          45950,
+          45500,
+          45100,
+          44700
+        ]
+      }
+    },
+    {
+      "uid": "F3ifh9lNdnyL5n6m97_LjBf2cC9",
+      "tmx_id": 26628,
+      "name": "Heavy With Hoping",
+      "author": "Aethal",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "B",
+        "times": [
+          47250,
+          46800,
+          46450,
+          46200
+        ]
+      }
+    },
+    {
+      "uid": "uMSVQqAc5pYfr5ViPo2gzKYE8Ge",
+      "tmx_id": 101954,
+      "name": "Jasmine",
+      "author": "rezzn.cute",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "B",
+        "times": [
+          51000,
+          50500,
+          50100,
+          49750
+        ]
+      }
+    },
+    {
+      "uid": "cytfr6ik3gcuVnDT68CpJBd57R4",
+      "tmx_id": 89346,
+      "name": "FSF || Vorsol",
+      "author": "willeknas",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "B",
+        "times": [
+          53650,
+          53150,
+          52750,
+          52450
+        ]
+      }
+    },
+    {
+      "uid": "OYUIWcCitIzgz77zcwjuhOfCQed",
+      "tmx_id": 141783,
+      "name": "FSOTW | Selesnya",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "B",
+        "times": [
+          49400,
+          48950,
+          48550,
+          48200
+        ]
+      }
+    },
+    {
+      "uid": "mVyiXhod8a_U75NWDyZTT3b25c7",
+      "tmx_id": 246650,
+      "name": "NCC²  -  TempoTempo",
+      "author": "satiTM",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "B",
+        "times": [
+          47400,
+          47000,
+          46650,
+          46400
+        ]
+      }
+    },
+    {
+      "uid": "v8OTZktTLzwnwcPLGLqcFbNwgRm",
+      "tmx_id": 83519,
+      "name": "Wario",
+      "author": "Mayonnaisius",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "A",
+        "times": [
+          52350,
+          51950,
+          51650,
+          51400
+        ]
+      }
+    },
+    {
+      "uid": "hVQGmGc9w28Ub5ZBK7zZiBQobwf",
+      "tmx_id": 46570,
+      "name": "EFS - Refuge",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "A",
+        "times": [
+          49750,
+          49350,
+          49050,
+          48750
+        ]
+      }
+    },
+    {
+      "uid": "J9V87DsShJC71iVZJjNS7ToQM1n",
+      "tmx_id": 54625,
+      "name": "GA2022FE - Zora's Domain",
+      "author": "Navi.wp",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "A",
+        "times": [
+          59450,
+          59050,
+          58750,
+          58350
+        ]
+      }
+    },
+    {
+      "uid": "EwRN6tRrbhANtEhhA3UeZ1cN26f",
+      "tmx_id": 77818,
+      "name": "FMS - Eternal Bliss",
+      "author": "Daduul.Tm",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "A",
+        "times": [
+          53250,
+          52850,
+          52500,
+          52200
+        ]
+      }
+    },
+    {
+      "uid": "DaAp2s6PoEQUk4AA9DczWPsYYvl",
+      "tmx_id": 76390,
+      "name": "FFS | Chill Day",
+      "author": "KengiKita",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "A",
+        "times": [
+          58600,
+          58050,
+          57600,
+          57250
+        ]
+      }
+    },
+    {
+      "uid": "PCWnnBzXf6d_yprxG59K409LVFk",
+      "tmx_id": 96832,
+      "name": "SBC - Fade",
+      "author": "satiTM",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "A+",
+        "times": [
+          55350,
+          54850,
+          54400,
+          54050
+        ]
+      }
+    },
+    {
+      "uid": "D2RyUxmhNvxOd4jdsIRFJC_rjuh",
+      "tmx_id": 183149,
+      "name": " FMS - Covet ft SamZim",
+      "author": "rw.pain",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "A+",
+        "times": [
+          56550,
+          56050,
+          55600,
+          55200
+        ]
+      }
+    },
+    {
+      "uid": "6H1DkVMF6k6cWExIYTPWyx4CoZ",
+      "tmx_id": 79994,
+      "name": "FMS - OLLA",
+      "author": "rW_Baboo",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "A+",
+        "times": [
+          55350,
+          54950,
+          54600,
+          54250
+        ]
+      }
+    },
+    {
+      "uid": "Aq6VphAtAsQLNTFRoVWZljSQqec",
+      "tmx_id": 99067,
+      "name": " Ragnell",
+      "author": "Mayonnaisius",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "A+",
+        "times": [
+          55200,
+          54750,
+          54350,
+          54050
+        ]
+      }
+    },
+    {
+      "uid": "BFE9wVP3zwDYxs55eZTvo_obvkk",
+      "tmx_id": 55323,
+      "name": "Love [in Every Single Way]",
+      "author": "Aethal",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "A+",
+        "times": [
+          66000,
+          65450,
+          65000,
+          64600
+        ]
+      }
+    },
+    {
+      "uid": "0483SQMn02SmvaQSmK_KXRaG2P8",
+      "tmx_id": 65133,
+      "name": "FMS - Spring Day ",
+      "author": "Evo.DC",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "S",
+        "times": [
+          55350,
+          54850,
+          54400,
+          54100
+        ]
+      }
+    },
+    {
+      "uid": "2Rca7_8rIThBsWrSsx7QtJROnf2",
+      "tmx_id": 244864,
+      "name": "SFS - Impact",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "S",
+        "times": [
+          58350,
+          57850,
+          57400,
+          57000
+        ]
+      }
+    },
+    {
+      "uid": "ICCZq9ajKx_3dBdsylMXgKpU2B2",
+      "tmx_id": 156172,
+      "name": "FMS - high voltage",
+      "author": "deluluna_",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "S",
+        "times": [
+          63000,
+          62450,
+          62000,
+          61650
+        ]
+      }
+    },
+    {
+      "uid": "bkRSwVuHSOqKxQK6wF92vVopYgj",
+      "tmx_id": 51660,
+      "name": "EFS - Alkaline (feat FireFox)",
+      "author": "Aspher",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "S",
+        "times": [
+          55100,
+          54650,
+          54200,
+          53850
+        ]
+      }
+    },
+    {
+      "uid": "acqSat_BdgotoToNLHS7qfDCqml",
+      "tmx_id": 25878,
+      "name": "FMS - Bloom ft Aethal",
+      "author": "Evo.Chroma",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "S",
+        "times": [
+          54300,
+          53850,
+          53450,
+          53050
+        ]
+      }
+    },
+    {
+      "uid": "UFc5XKCopC3JjJYq2qnPkXi4Y8l",
+      "tmx_id": 15166,
+      "name": "Philosophenweg",
+      "author": "AR_FireFox.",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          83750,
+          82750,
+          82000,
+          81450
+        ]
+      }
+    },
+    {
+      "uid": "zXbRKNJSK7L0xI11ZpOKoRnnFca",
+      "tmx_id": 20979,
+      "name": "FMS - Zeitgeist",
+      "author": "AR_FireFox.",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          55550,
+          55000,
+          54500,
+          54100
+        ]
+      }
+    },
+    {
+      "uid": "Z1pPIzscSZT_izEwvk1gbHErqjl",
+      "tmx_id": 38522,
+      "name": "FMS - RAILGUN ",
+      "author": "Aspher",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          52100,
+          51550,
+          51100,
+          50650
+        ]
+      }
+    },
+    {
+      "uid": "iP52GznQ8h7DBXjGRmOXEuEBkGb",
+      "tmx_id": 361,
+      "name": "DC's Speed Park",
+      "author": "Evo.DC",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          62100,
+          61550,
+          61000,
+          60500
+        ]
+      }
+    },
+    {
+      "uid": "rkagzSr6yef75WENXnZz7ODCYU6",
+      "tmx_id": 17487,
+      "name": "elgon",
+      "author": "squikeay.wp",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          100500,
+          99250,
+          98250,
+          97500
+        ]
+      }
+    },
+    {
+      "uid": "btWO9Aeq9SIrh9tga4PV9wDHxTe",
+      "tmx_id": 76613,
+      "name": "FMS - Reminiscence",
+      "author": "AR_FireFox.",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "S+",
+        "times": [
+          62450,
+          61900,
+          61400,
+          60950
+        ]
+      }
+    },
+    {
+      "uid": "xAWdQB06lMPwME9NlmRf4_z7UV",
+      "tmx_id": 152536,
+      "name": "FMS - Atomize",
+      "author": "Mayonnaisius",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "S+",
+        "times": [
+          61500,
+          61000,
+          60500,
+          60000
+        ]
+      }
+    },
+    {
+      "uid": "4GU6xdCQAPBp0GPOV_VMWRqLOTb",
+      "tmx_id": 109861,
+      "name": "﻿ FMS - Baianá",
+      "author": "BLUTIG.",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "S+",
+        "times": [
+          62350,
+          61850,
+          61400,
+          61000
+        ]
+      }
+    },
+    {
+      "uid": "1lRPzl8rPmiKQvCYWMmcm530ok",
+      "tmx_id": 155588,
+      "name": "FMS - Emperor",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "S+",
+        "times": [
+          61550,
+          61000,
+          60500,
+          60050
+        ]
+      }
+    },
+    {
+      "uid": "4a4hFsx0oTCJoAwZCxwcwv61BJf",
+      "tmx_id": 114606,
+      "name": "FMS - Reflections ft' Westcomb",
+      "author": "EntryLag",
+      "mod": "",
+      "difficulty": 3,
+      "pvm": {
+        "grade": "S+",
+        "times": [
+          57500,
+          57000,
+          56550,
+          56100
+        ]
+      }
+    },
+    {
+      "uid": "gAiTFgbdJYwoGjsZ8s4RBdHfiM6",
+      "tmx_id": 78367,
+      "name": "FMS - banana",
+      "author": "deluluna_",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "GOD",
+        "times": [
+          58250,
+          57650,
+          57150,
+          56650
+        ]
+      }
+    },
+    {
+      "uid": "3vrxkDIH3TalSIJgtYuBezFFpwm",
+      "tmx_id": 77540,
+      "name": "FMS - Gangway",
+      "author": "AR_FireFox.",
+      "mod": "",
+      "difficulty": 3,
+      "pvm": {
+        "grade": "GOD",
+        "times": [
+          59850,
+          59350,
+          58850,
+          58350
+        ]
+      }
+    },
+    {
+      "uid": "TY3_fZ5ZCuMR5kouxNEqW2c3Cw",
+      "tmx_id": 104550,
+      "name": "Portrait",
+      "author": "panth_tm",
+      "mod": "",
+      "difficulty": 3,
+      "pvm": {
+        "grade": "GOD",
+        "times": [
+          71000,
+          70350,
+          69800,
+          69400
+        ]
+      }
+    },
+    {
+      "uid": "KYqOP2IuykLPqMeCsn2florJYKf",
+      "tmx_id": 157005,
+      "name": "FMS - Below Average ft Mayonnaisius",
+      "author": "Kyrill.TM",
+      "mod": "",
+      "difficulty": 3,
+      "pvm": {
+        "grade": "GOD",
+        "times": [
+          66700,
+          66250,
+          65800,
+          65300
+        ]
+      }
+    },
+    {
+      "uid": "qZZR9Ey4DMpUKurxZDSp_qIZuH0",
+      "tmx_id": 90896,
+      "name": "Conduit of Worlds",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 3,
+      "pvm": {
+        "grade": "GOD",
+        "times": [
+          72550,
+          71950,
+          71450,
+          71100
+        ]
+      }
+    },
+    {
+      "uid": "SlIYbWMcz_oss8jAqsqTYmiCl1l",
+      "tmx_id": 99753,
+      "name": "FSF || Hard Pressed",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 3,
+      "pvm": {
+        "grade": "ENDURO",
+        "times": [
+          123500,
+          120000,
+          118000
+        ]
+      }
+    },
+    {
+      "uid": "lNTrUdQPNQfFc2DHdQpl13ri4r6",
+      "tmx_id": 49248,
+      "name": "CCC2 - Woven",
+      "author": "BLUTIG.",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ENDURO",
+        "times": [
+          130000,
+          128750,
+          127500
+        ]
+      }
+    },
+    {
+      "uid": "PR_L_zXHme_4FeJ1oDzcxHiisv9",
+      "tmx_id": 122175,
+      "name": "FSF || Silverkula ft Linh",
+      "author": "willeknas",
+      "mod": "",
+      "difficulty": 3,
+      "pvm": {
+        "grade": "ENDURO",
+        "times": [
+          150000,
+          145000,
+          143750
+        ]
+      }
+    },
+    {
+      "uid": "_Z4SId22kNSvXruOEBXVym9eig3",
+      "tmx_id": 47758,
+      "name": "deserted Monument",
+      "author": "psYchoedgE",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ENDURO",
+        "times": [
+          227000,
+          220000,
+          215000
+        ]
+      }
+    },
+    {
+      "uid": "YnlxRZpdU5gi9QpoTvkmtA5s2m5",
+      "tmx_id": 51013,
+      "name": "Yggdrasil l|I",
+      "author": "AR_FireFox.",
+      "mod": "",
+      "difficulty": 3,
+      "pvm": {
+        "grade": "ENDURO",
+        "times": [
+          256000,
+          250000,
+          244000
+        ]
+      }
+    }
+  ]
+}
