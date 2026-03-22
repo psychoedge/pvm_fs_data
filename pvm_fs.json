@@ -4,21 +4,21 @@
       {
         "name": "Player",
         "icon": "\uF111",
-        "colour": "BBB"
+        "colour": "c63"
       },
       {
         "name": "Intermediate",
         "icon": "\uF111",
-        "colour": "EC3"
+        "colour": "BBB"
       },
       {
         "name": "Advanced",
         "icon": "\uF111",
-        "colour": "c63"
+        "colour": "EC3"
       },
       {
         "name": "Alien",
-        "icon": "\uF111",
+        "icon": "\uF05B",
         "colour": "488"
       }
     ],
