@@ -2,24 +2,24 @@
   "structure": {
     "medals": [
       {
-        "name": "Player",
-        "icon": "\uF111",
-        "colour": "c63"
+        "colour": "964",
+        "icon": "\uf10c",
+        "name": "PLAYER"
       },
       {
-        "name": "Intermediate",
-        "icon": "\uF111",
-        "colour": "BBB"
+        "colour": "778",
+        "icon": "\uf111",
+        "name": "INTERMEDIATE"
       },
       {
-        "name": "Advanced",
-        "icon": "\uF111",
-        "colour": "EC3"
+        "colour": "FC5",
+        "icon": "\uf111",
+        "name": "ADVANCED"
       },
       {
-        "name": "Alien",
-        "icon": "\uF05B",
-        "colour": "488"
+        "colour": "FC5",
+        "icon": "\uf05b",
+        "name": "ALIEN"
       }
     ],
     "id": 2
@@ -111,87 +111,87 @@
       }
     },
     {
-      "uid": "lWddkP8cxrmUL3RTp633mpu8Dm7",
-      "tmx_id": 33208,
-      "name": "Urban Dash",
-      "author": "Danger.Rae",
-      "mod": "",
-      "difficulty": 0,
-      "pvm": {
-        "grade": "CLASSIC",
-        "times": [
-          46700,
-          46300,
-          45950,
-          45650
-        ]
-      }
-    },
-    {
-      "uid": "MGGEPxbfKMbvINUElzg8jcEkCqe",
-      "tmx_id": 87546,
-      "name": "Left or Right",
-      "author": "Han-Tyumi_TM",
+      "uid": "xdn1z4g3rcPg_k8EMRXuNqwWR5",
+      "tmx_id": 4555,
+      "name": "Neckarwiese",
+      "author": "AR_FireFox.",
       "mod": "",
       "difficulty": 1,
       "pvm": {
-        "grade": "CLASSIC",
+        "grade": "OLDIES",
         "times": [
-          48750,
-          48300,
-          47950,
-          47650
+          33800,
+          33550,
+          33300,
+          33100
         ]
       }
     },
     {
-      "uid": "kgnTnaGePh55DktNc959PMDHwp3",
-      "tmx_id": 38423,
-      "name": "White Wolf",
-      "author": "Unrider",
+      "uid": "6C4MJAFg4KO7jn2i4RLVK7DHHvh",
+      "tmx_id": 4128,
+      "name": "Dionysos",
+      "author": "RadixLecti",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "OLDIES",
+        "times": [
+          39400,
+          39050,
+          38800,
+          38600
+        ]
+      }
+    },
+    {
+      "uid": "MGf_mxHUx1OlSpDGdmruR8LX8d",
+      "tmx_id": 867,
+      "name": "Lychee tree",
+      "author": "apX.Litchy",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "OLDIES",
+        "times": [
+          41450,
+          41150,
+          40950,
+          40750
+        ]
+      }
+    },
+    {
+      "uid": "lEQtnZ7wHpyA30FwJCrMb2g2d2n",
+      "tmx_id": 4746,
+      "name": "Hourglass",
+      "author": "MariogalaxieTM",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "OLDIES",
+        "times": [
+          52450,
+          52000,
+          51700,
+          51450
+        ]
+      }
+    },
+    {
+      "uid": "y45oxsgxdywe_jXhl9r5YJ25wm",
+      "tmx_id": 3980,
+      "name": "concrete charm'",
+      "author": "apX.Phoenix",
       "mod": "",
       "difficulty": 1,
       "pvm": {
-        "grade": "CLASSIC",
+        "grade": "OLDIES",
         "times": [
-          45500,
-          45150,
-          44850,
-          44600
-        ]
-      }
-    },
-    {
-      "uid": "wq7RcmdkKRNh6KlMiUJ3SmB2Vpe",
-      "tmx_id": 52866,
-      "name": "Mardu",
-      "author": "Everyrev3",
-      "mod": "",
-      "difficulty": 0,
-      "pvm": {
-        "grade": "CLASSIC",
-        "times": [
-          45400,
-          44950,
-          44600,
-          44300
-        ]
-      }
-    },
-    {
-      "uid": "8IMz8cA9WH_zj0XsIubsa03hu5",
-      "tmx_id": 30348,
-      "name": "purple",
-      "author": "EntryLag",
-      "mod": "",
-      "difficulty": 0,
-      "pvm": {
-        "grade": "CLASSIC",
-        "times": [
-          38950,
-          38600,
-          38250,
-          37950
+          42850,
+          42400,
+          42100,
+          41850
         ]
       }
     },
@@ -249,7 +249,7 @@
     {
       "uid": "GRKDr1frPJKJP0ttD6cWScBMJvi",
       "tmx_id": 17118,
-      "name": "﻿イ入»ŦlєॅxN - Kings Never Die 2020",
+      "name": "\ufeff\u30a4\u5165\u00bb\u0166l\u0454\u0945xN - Kings Never Die 2020",
       "author": "bartsimpson94",
       "mod": "",
       "difficulty": 1,
@@ -366,91 +366,6 @@
       }
     },
     {
-      "uid": "xdn1z4g3rcPg_k8EMRXuNqwWR5",
-      "tmx_id": 4555,
-      "name": "Neckarwiese",
-      "author": "AR_FireFox.",
-      "mod": "",
-      "difficulty": 1,
-      "pvm": {
-        "grade": "OLDIES",
-        "times": [
-          33800,
-          33550,
-          33300,
-          33100
-        ]
-      }
-    },
-    {
-      "uid": "6C4MJAFg4KO7jn2i4RLVK7DHHvh",
-      "tmx_id": 4128,
-      "name": "Dionysos",
-      "author": "RadixLecti",
-      "mod": "",
-      "difficulty": 0,
-      "pvm": {
-        "grade": "OLDIES",
-        "times": [
-          39400,
-          39050,
-          38800,
-          38600
-        ]
-      }
-    },
-    {
-      "uid": "MGf_mxHUx1OlSpDGdmruR8LX8d",
-      "tmx_id": 867,
-      "name": "Lychee tree",
-      "author": "apX.Litchy",
-      "mod": "",
-      "difficulty": 2,
-      "pvm": {
-        "grade": "OLDIES",
-        "times": [
-          41450,
-          41150,
-          40950,
-          40750
-        ]
-      }
-    },
-    {
-      "uid": "lEQtnZ7wHpyA30FwJCrMb2g2d2n",
-      "tmx_id": 4746,
-      "name": "Hourglass",
-      "author": "MariogalaxieTM",
-      "mod": "",
-      "difficulty": 2,
-      "pvm": {
-        "grade": "OLDIES",
-        "times": [
-          52450,
-          52000,
-          51700,
-          51450
-        ]
-      }
-    },
-    {
-      "uid": "y45oxsgxdywe_jXhl9r5YJ25wm",
-      "tmx_id": 3980,
-      "name": "concrete charm'",
-      "author": "apX.Phoenix",
-      "mod": "",
-      "difficulty": 1,
-      "pvm": {
-        "grade": "OLDIES",
-        "times": [
-          42850,
-          42400,
-          42100,
-          41850
-        ]
-      }
-    },
-    {
       "uid": "oU7sRtkmX2fRqRFH5kRCM0A7IHm",
       "tmx_id": 198320,
       "name": "Romance Is Dead (no cut)",
@@ -532,6 +447,91 @@
           42700,
           42350,
           42150
+        ]
+      }
+    },
+    {
+      "uid": "lWddkP8cxrmUL3RTp633mpu8Dm7",
+      "tmx_id": 33208,
+      "name": "Urban Dash",
+      "author": "Danger.Rae",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          46700,
+          46300,
+          45950,
+          45650
+        ]
+      }
+    },
+    {
+      "uid": "MGGEPxbfKMbvINUElzg8jcEkCqe",
+      "tmx_id": 87546,
+      "name": "Left or Right",
+      "author": "Han-Tyumi_TM",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          48750,
+          48300,
+          47950,
+          47650
+        ]
+      }
+    },
+    {
+      "uid": "kgnTnaGePh55DktNc959PMDHwp3",
+      "tmx_id": 38423,
+      "name": "White Wolf",
+      "author": "Unrider",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          45500,
+          45150,
+          44850,
+          44600
+        ]
+      }
+    },
+    {
+      "uid": "wq7RcmdkKRNh6KlMiUJ3SmB2Vpe",
+      "tmx_id": 52866,
+      "name": "Mardu",
+      "author": "Everyrev3",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          45400,
+          44950,
+          44600,
+          44300
+        ]
+      }
+    },
+    {
+      "uid": "8IMz8cA9WH_zj0XsIubsa03hu5",
+      "tmx_id": 30348,
+      "name": "purple",
+      "author": "EntryLag",
+      "mod": "",
+      "difficulty": 0,
+      "pvm": {
+        "grade": "CLASSIC",
+        "times": [
+          38950,
+          38600,
+          38250,
+          37950
         ]
       }
     },
@@ -691,7 +691,7 @@
     {
       "uid": "mVyiXhod8a_U75NWDyZTT3b25c7",
       "tmx_id": 246650,
-      "name": "NCC²  -  TempoTempo",
+      "name": "NCC\u00b2  -  TempoTempo",
       "author": "satiTM",
       "mod": "",
       "difficulty": 0,
@@ -787,6 +787,91 @@
           58050,
           57600,
           57250
+        ]
+      }
+    },
+    {
+      "uid": "UFc5XKCopC3JjJYq2qnPkXi4Y8l",
+      "tmx_id": 15166,
+      "name": "Philosophenweg",
+      "author": "AR_FireFox.",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          83750,
+          82750,
+          82000,
+          81450
+        ]
+      }
+    },
+    {
+      "uid": "zXbRKNJSK7L0xI11ZpOKoRnnFca",
+      "tmx_id": 20979,
+      "name": "FMS - Zeitgeist",
+      "author": "AR_FireFox.",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          55550,
+          55000,
+          54500,
+          54100
+        ]
+      }
+    },
+    {
+      "uid": "Z1pPIzscSZT_izEwvk1gbHErqjl",
+      "tmx_id": 38522,
+      "name": "FMS - RAILGUN ",
+      "author": "Aspher",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          52100,
+          51550,
+          51100,
+          50650
+        ]
+      }
+    },
+    {
+      "uid": "iP52GznQ8h7DBXjGRmOXEuEBkGb",
+      "tmx_id": 361,
+      "name": "DC's Speed Park",
+      "author": "Evo.DC",
+      "mod": "",
+      "difficulty": 2,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          62100,
+          61550,
+          61000,
+          60500
+        ]
+      }
+    },
+    {
+      "uid": "rkagzSr6yef75WENXnZz7ODCYU6",
+      "tmx_id": 17487,
+      "name": "elgon",
+      "author": "squikeay.wp",
+      "mod": "",
+      "difficulty": 1,
+      "pvm": {
+        "grade": "ICONIC",
+        "times": [
+          100500,
+          99250,
+          98250,
+          97500
         ]
       }
     },
@@ -961,91 +1046,6 @@
       }
     },
     {
-      "uid": "UFc5XKCopC3JjJYq2qnPkXi4Y8l",
-      "tmx_id": 15166,
-      "name": "Philosophenweg",
-      "author": "AR_FireFox.",
-      "mod": "",
-      "difficulty": 2,
-      "pvm": {
-        "grade": "ICONIC",
-        "times": [
-          83750,
-          82750,
-          82000,
-          81450
-        ]
-      }
-    },
-    {
-      "uid": "zXbRKNJSK7L0xI11ZpOKoRnnFca",
-      "tmx_id": 20979,
-      "name": "FMS - Zeitgeist",
-      "author": "AR_FireFox.",
-      "mod": "",
-      "difficulty": 2,
-      "pvm": {
-        "grade": "ICONIC",
-        "times": [
-          55550,
-          55000,
-          54500,
-          54100
-        ]
-      }
-    },
-    {
-      "uid": "Z1pPIzscSZT_izEwvk1gbHErqjl",
-      "tmx_id": 38522,
-      "name": "FMS - RAILGUN ",
-      "author": "Aspher",
-      "mod": "",
-      "difficulty": 2,
-      "pvm": {
-        "grade": "ICONIC",
-        "times": [
-          52100,
-          51550,
-          51100,
-          50650
-        ]
-      }
-    },
-    {
-      "uid": "iP52GznQ8h7DBXjGRmOXEuEBkGb",
-      "tmx_id": 361,
-      "name": "DC's Speed Park",
-      "author": "Evo.DC",
-      "mod": "",
-      "difficulty": 2,
-      "pvm": {
-        "grade": "ICONIC",
-        "times": [
-          62100,
-          61550,
-          61000,
-          60500
-        ]
-      }
-    },
-    {
-      "uid": "rkagzSr6yef75WENXnZz7ODCYU6",
-      "tmx_id": 17487,
-      "name": "elgon",
-      "author": "squikeay.wp",
-      "mod": "",
-      "difficulty": 1,
-      "pvm": {
-        "grade": "ICONIC",
-        "times": [
-          100500,
-          99250,
-          98250,
-          97500
-        ]
-      }
-    },
-    {
       "uid": "btWO9Aeq9SIrh9tga4PV9wDHxTe",
       "tmx_id": 76613,
       "name": "FMS - Reminiscence",
@@ -1082,7 +1082,7 @@
     {
       "uid": "4GU6xdCQAPBp0GPOV_VMWRqLOTb",
       "tmx_id": 109861,
-      "name": "﻿ FMS - Baianá",
+      "name": "\ufeff FMS - Baian\u00e1",
       "author": "BLUTIG.",
       "mod": "",
       "difficulty": 2,
@@ -1226,7 +1226,8 @@
         "grade": "ENDURO",
         "times": [
           123500,
-          120000,
+          120750,
+          119000,
           118000
         ]
       }
@@ -1242,7 +1243,8 @@
         "grade": "ENDURO",
         "times": [
           130000,
-          128750,
+          129000,
+          128250,
           127500
         ]
       }
@@ -1257,8 +1259,9 @@
       "pvm": {
         "grade": "ENDURO",
         "times": [
-          150000,
-          145000,
+          152500,
+          147500,
+          145250,
           143750
         ]
       }
@@ -1274,7 +1277,8 @@
         "grade": "ENDURO",
         "times": [
           227000,
-          220000,
+          221250,
+          217500,
           215000
         ]
       }
@@ -1289,8 +1293,9 @@
       "pvm": {
         "grade": "ENDURO",
         "times": [
-          256000,
-          250000,
+          257000,
+          251500,
+          247500,
           244000
         ]
       }
